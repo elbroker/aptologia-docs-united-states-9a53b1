@@ -1,0 +1,12 @@
+# 100 Apartments for Rent in ZIP 75212 (Dallas area) Under $4,000
+
+> Apartments for Rent in ZIP 75212 (Dallas area) Under $4,000: 100 listings, from $950. Median $1,978/mo. Prices in USD per month. Figures from active…
+
+## What the data shows
+
+1. What is the median rent of apartments for rent in ZIP 75212 (Dallas area) under $4,000? There are 100 apartments for rent in ZIP 75212 (Dallas area) under $4,000 today. The median rent is $1,978 per month; 8 in 10 are between $1,168 and $3,311. Per sq ft: $1.65.
+2. How many apartments for rent in ZIP 75212 (Dallas area) under $4,000 are there? 100 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/dallas-tx/75212/under-4000](https://www.aptologia.com/us/rent/dallas-tx/75212/under-4000)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
