@@ -1,0 +1,12 @@
+# Wanatah, IN ZIP Code: 46390 (Map)
+
+> The ZIP code for Wanatah, IN is 46390, in LaPorte County. 2,554 people live in it.
+
+## Key findings
+
+1. The ZIP code for Wanatah, IN is 46390, in LaPorte County. 2,554 people live in it.
+2. What is the ZIP code for Wanatah, IN? 46390.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/zip-codes/wanatah-in](https://www.aptologia.com/us/zip-codes/wanatah-in)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
